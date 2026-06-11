@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Cascadia Family Group — Immigration · Mortgages · Real Estate</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,400;6..72,500;6..72,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Noto+Sans+SC:wght@400;500;700&family=Noto+Serif+SC:wght@500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css?v=3" />
+  <style>
+    /* ---------- responsive ---------- */
+    .mobile-only { display: none; }
+    @media (max-width: 980px) {
+      .hero-grid, .calc-wrap, .pagehero-grid, .contact-grid { grid-template-columns: 1fr !important; }
+      .pagehero-img { max-width: 420px; }
+      .newcomer-band { grid-template-columns: 1fr !important; }
+      .newcomer-band .ph { min-height: 220px; }
+      .journey-grid, .t-grid, .res-grid, .values-grid, .team-grid { grid-template-columns: 1fr 1fr !important; }
+      .journey-arrow { display: none !important; }
+      .areas-grid { grid-template-columns: 1fr 1fr !important; }
+      .calc-grid { grid-template-columns: 1fr !important; }
+      .desktop-nav { display: none !important; }
+      .mobile-only { display: flex !important; }
+    }
+    @media (max-width: 620px) {
+      body { font-size: 16px; }
+      .section { padding: 60px 0; }
+      .wrap { padding: 0 18px; }
+      .journey-grid, .t-grid, .res-grid, .values-grid, .team-grid, .areas-grid, .svc-grid { grid-template-columns: 1fr !important; }
+      .float-card { display: none !important; }
+      .trust-strip { justify-content: center; text-align: center; }
+      .cb-label { display: none; }
+      .contact-bar .wrap span { font-size: 12.5px; }
+    }
+    /* keep content clear of the fixed contact bar */
+    footer { scroll-margin-bottom: 80px; }
+  </style>
+</head>
+<body>
+  <div id="root"></div>
+
+  <script src="https://unpkg.com/react@18.3.1/umd/react.development.js" integrity="sha384-hD6/rw4ppMLGNu3tX5cjIb+uRZ7UkRJ6BPkLpg4hAu/6onKUg4lLsHAs9EBPT82L" crossorigin="anonymous"></script>
+  <script src="https://unpkg.com/react-dom@18.3.1/umd/react-dom.development.js" integrity="sha384-u6aeetuaXnQ38mYT8rp6sbXaQe3NL9t+IBXmnYxwkUI2Hw4bsp2Wvmx4yRQF1uAm" crossorigin="anonymous"></script>
+  <script src="https://unpkg.com/@babel/standalone@7.29.0/babel.min.js" integrity="sha384-m08KidiNqLdpJqLq95G/LEi8Qvjl/xUYll3QILypMoQ65QorJ9Lvtp2RXYGBFj1y" crossorigin="anonymous"></script>
+
+  <script type="text/babel" src="components.jsx"></script>
+  <script type="text/babel" src="page-home.jsx"></script>
+  <script type="text/babel" src="page-inner.jsx"></script>
+  <script type="text/babel" src="app.jsx"></script>
+</body>
+</html>
